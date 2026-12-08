@@ -1,0 +1,50 @@
+{
+  "model_name": "Random Forest",
+  "strategy": "class_weight",
+  "threshold": 0.31450530472419014,
+  "best_params": {
+    "modele__max_depth": 10,
+    "modele__min_samples_leaf": 1
+  },
+  "feature_columns": [
+    "Type",
+    "Air temperature [K]",
+    "Process temperature [K]",
+    "Rotational speed [rpm]",
+    "Torque [Nm]",
+    "Tool wear [min]"
+  ],
+  "numeric_features": [
+    "Air temperature [K]",
+    "Process temperature [K]",
+    "Rotational speed [rpm]",
+    "Torque [Nm]",
+    "Tool wear [min]"
+  ],
+  "categorical_features": [
+    "Type"
+  ],
+  "training_rows": 8000,
+  "test_rows": 2000,
+  "random_state": 42,
+  "cv_folds": 5,
+  "sklearn_version": "1.8.0",
+  "imblearn_version": "0.14.1",
+  "artifact_metrics": {
+    "accuracy": 0.9635,
+    "precision": 0.4778761061946903,
+    "recall": 0.7941176470588235,
+    "f1": 0.5966850828729282,
+    "f2": 0.7012987012987013,
+    "roc_auc": 0.9568109852636708,
+    "pr_auc": 0.6209327770169347,
+    "balanced_accuracy": 0.8817896723906954,
+    "specificity": 0.9694616977225673,
+    "mcc": 0.5993589813137524,
+    "tn": 1873,
+    "fp": 59,
+    "fn": 14,
+    "tp": 54
+  },
+  "reproducibility_note": "Modèle retenu selon le F1 moyen de GridSearchCV calculé sur le train uniquement. Le seuil est défini sans utiliser le jeu de test."
+}
