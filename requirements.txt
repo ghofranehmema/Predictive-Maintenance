@@ -9,3 +9,4 @@ matplotlib>=3.8
 seaborn>=0.13
 nbformat>=5.9
 nbclient>=0.10
+plotly==6.5.0
